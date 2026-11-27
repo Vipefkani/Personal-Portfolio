@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work — Peter Ogenga</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="nav-wrap">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Peter Ogenga, home">PO<span>.</span></a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a class="active" href="projects.html">Work</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <a class="nav-cta" href="contact.html">Let’s talk <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main class="inner-page">
+        <section class="projects-page">
+            <div class="projects-intro">
+                <div>
+                    <p class="section-label">02 / Selected work</p>
+                    <h1>Ideas brought<br><em>to life.</em></h1>
+                </div>
+                <p>A selection of digital experiences shaped through research, visual craft, and purposeful development.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card project-one">
+                    <div class="project-visual">
+                        <div class="mock-window"><div class="mock-nav"><i></i><i></i><i></i></div><div class="mock-content"><span>HELLO</span><strong>Future<br>Forward.</strong></div></div>
+                    </div>
+                    <div class="project-meta"><h3>Studio Nova</h3><span>Web design · Development</span></div>
+                </article>
+                <article class="project-card project-two">
+                    <div class="project-visual">
+                        <div class="phone-mock"><div class="phone-speaker"></div><div class="phone-screen"><span>GOOD MORNING</span><strong>Make today<br>count.</strong></div></div>
+                    </div>
+                    <div class="project-meta"><h3>Mindful App</h3><span>Product design · UX/UI</span></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand" href="index.html">PO<span>.</span></a>
+        <p>© 2026 Peter Ogenga</p>
+        <div class="socials"><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Instagram</a></div>
+    </footer>
+    <script>
+        const button=document.querySelector('.menu-button'),links=document.querySelector('.nav-links');
+        button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));links.classList.toggle('open')});
+    </script>
+</body>
+</html>

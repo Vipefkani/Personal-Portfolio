@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Peter Ogenga</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="nav-wrap">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Peter Ogenga, home">PO<span>.</span></a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Work</a>
+                <a class="active" href="contact.html">Contact</a>
+            </div>
+            <a class="nav-cta" href="mailto:peter@example.com">Email me <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main class="inner-page">
+        <section class="contact-page">
+            <p class="section-label">03 / Contact</p>
+            <div class="contact-layout">
+                <h1>Have a project?<br><em>Let’s talk.</em></h1>
+                <form class="contact-form" action="mailto:peter@example.com" method="post" enctype="text/plain">
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" type="text" placeholder="John Doe" required>
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" placeholder="john@example.com" required>
+                    <label for="message">Tell me about it</label>
+                    <textarea id="message" name="message" placeholder="I’d like to build..." required></textarea>
+                    <button class="primary-button" type="submit">Send inquiry <span>↗</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand" href="index.html">PO<span>.</span></a>
+        <p>© 2026 Peter Ogenga</p>
+        <div class="socials"><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Instagram</a></div>
+    </footer>
+    <script>
+        const button=document.querySelector('.menu-button'),links=document.querySelector('.nav-links');
+        button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));links.classList.toggle('open')});
+    </script>
+</body>
+</html>
